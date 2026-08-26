@@ -1,0 +1,283 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Amar Herbal Origins – Psyllium Husk Report 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Inter',sans-serif; background:#f4f6f0; color:#1a1a1a; }
+
+  /* PAGE */
+  .page {
+    max-width:1100px; margin:30px auto; background:#fff;
+    border-radius:12px; overflow:hidden;
+    box-shadow:0 4px 24px rgba(0,0,0,0.12);
+  }
+
+  /* HEADER */
+  header {
+    background:linear-gradient(135deg,#1a4a2e,#2d7a4f);
+    padding:32px 40px;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .header-left { display:flex; align-items:center; gap:16px; }
+  .header-left img { height:64px; border-radius:8px; }
+  .brand h1 { color:#f0d080; font-size:1.5rem; font-weight:800; }
+  .brand p { color:rgba(255,255,255,0.7); font-size:0.85rem; margin-top:2px; }
+  .header-right { text-align:right; }
+  .header-right .tag { color:rgba(255,255,255,0.6); font-size:0.78rem; }
+  .header-right .val { color:#f0d080; font-size:0.9rem; font-weight:700; }
+
+  /* SECTION TITLE */
+  .sec-title {
+    font-size:0.7rem; font-weight:700; letter-spacing:2.5px;
+    text-transform:uppercase; color:#2d7a4f; margin-bottom:12px;
+    border-left:3px solid #c9a84c; padding-left:8px;
+  }
+
+  /* BODY */
+  .body { padding:32px 40px; display:flex; flex-direction:column; gap:28px; }
+
+  /* STATS ROW */
+  .stats-row { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; }
+  .stat { background:#f4f6f0; border-radius:8px; padding:14px 10px; text-align:center; border-top:3px solid #2d7a4f; }
+  .stat .n { font-size:1.3rem; font-weight:800; color:#1a4a2e; }
+  .stat .l { font-size:0.7rem; color:#666; margin-top:3px; }
+
+  /* TWO COL */
+  .two-col { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  .three-col { display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px; }
+
+  /* BOX */
+  .box { background:#f9fdf9; border:1px solid #d4e8d4; border-radius:8px; padding:18px; }
+  .box h3 { font-size:0.82rem; font-weight:700; color:#1a4a2e; margin-bottom:10px; }
+
+  /* TABLE */
+  table { width:100%; border-collapse:collapse; font-size:0.8rem; }
+  th { background:#1a4a2e; color:#fff; padding:8px 10px; text-align:left; font-weight:600; font-size:0.75rem; }
+  td { padding:7px 10px; border-bottom:1px solid #eee; color:#333; }
+  tr:hover td { background:#f0f9f0; }
+  td:first-child { font-weight:600; color:#1a4a2e; }
+  .chip { display:inline-block; padding:2px 8px; border-radius:100px; font-size:0.68rem; font-weight:600; }
+  .c-food { background:#d4edda; color:#155724; }
+  .c-pharma { background:#cce5ff; color:#004085; }
+  .c-org { background:#fff3cd; color:#856404; }
+  .badge { background:#1a4a2e; color:#f0d080; padding:2px 8px; border-radius:100px; font-size:0.72rem; font-weight:700; }
+
+  /* MARKET TABLE */
+  .trend-up { color:#22a06b; font-weight:700; }
+  .trend-dn { color:#e53e3e; font-weight:700; }
+  .bar-wrap { background:#e8f5e9; border-radius:100px; height:6px; margin-top:3px; overflow:hidden; }
+  .bar-fill { background:linear-gradient(90deg,#2d7a4f,#4caf72); height:100%; border-radius:100px; }
+
+  /* PRODUCTS */
+  .prod { background:#f4f6f0; border-radius:8px; padding:14px; border-left:3px solid #c9a84c; }
+  .prod h4 { font-size:0.82rem; font-weight:700; color:#1a4a2e; margin-bottom:5px; }
+  .prod p { font-size:0.74rem; color:#555; margin-bottom:6px; }
+  .tag { display:inline-block; background:#e8f5e9; color:#2d7a4f; padding:1px 7px; border-radius:100px; font-size:0.65rem; font-weight:600; margin:1px; }
+
+  /* STRATEGY */
+  .stages { display:grid; grid-template-columns:repeat(5,1fr); gap:0; }
+  .stage { background:#1a4a2e; padding:14px 10px; text-align:center; position:relative; border-right:2px solid rgba(255,255,255,0.15); }
+  .stage:last-child { border-right:none; }
+  .stage:first-child { border-radius:8px 0 0 8px; }
+  .stage:last-child { border-radius:0 8px 8px 0; }
+  .stage .sn { color:#f0d080; font-size:1rem; font-weight:800; }
+  .stage .st { color:#fff; font-size:0.72rem; font-weight:700; margin:4px 0 3px; }
+  .stage .sd { color:rgba(255,255,255,0.6); font-size:0.65rem; }
+
+  /* CERTS */
+  .cert { background:#f9fdf9; border:1px solid #d4e8d4; border-radius:8px; padding:10px; text-align:center; }
+  .cert .ci { font-size:1.4rem; display:block; margin-bottom:4px; }
+  .cert .cn { font-weight:700; font-size:0.75rem; color:#1a4a2e; }
+  .cert .cd { font-size:0.65rem; color:#666; margin-top:2px; }
+
+  /* FOOTER */
+  footer {
+    background:#1a4a2e; color:rgba(255,255,255,0.6);
+    padding:14px 40px; font-size:0.72rem; text-align:center;
+  }
+  footer span { color:#f0d080; font-weight:600; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- HEADER -->
+<header>
+  <div class="header-left">
+    <img src="psyllium husk amar.png" alt="Amar Herbal Origins"/>
+    <div class="brand">
+      <h1>Amar Herbal Origins</h1>
+      <p>Psyllium Husk (Isabgol) — Export Market Intelligence Report 2026</p>
+    </div>
+  </div>
+  <div class="header-right">
+    <div class="tag">HS Code</div>
+    <div class="val">12119032</div>
+    <div style="margin-top:6px;" class="tag">Source: ITC Trade Map</div>
+  </div>
+</header>
+
+<div class="body">
+
+  <!-- KEY STATS -->
+  <div>
+    <div class="sec-title">Key Market Highlights</div>
+    <div class="stats-row">
+      <div class="stat"><div class="n">80–85%</div><div class="l">India's Global Supply Share</div></div>
+      <div class="stat"><div class="n">$436M</div><div class="l">India Export Value 2024</div></div>
+      <div class="stat"><div class="n">7%+</div><div class="l">Market CAGR (2024–2030)</div></div>
+      <div class="stat"><div class="n">50+</div><div class="l">Export Destinations</div></div>
+      <div class="stat"><div class="n">50–70K MT</div><div class="l">Annual India Export (est.)</div></div>
+    </div>
+  </div>
+
+  <!-- PRODUCTS + QUALITY -->
+  <div class="two-col">
+    <!-- PRODUCTS -->
+    <div>
+      <div class="sec-title">Product Range</div>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <div class="prod">
+          <h4>&#127807; Whole Psyllium Husk</h4>
+          <p>Natural fiber structure intact. Most popular for supplement &amp; pharma markets.</p>
+          <span class="tag">85%</span><span class="tag">95%</span><span class="tag">98%</span><span class="tag">99%</span><span class="tag">99.5%</span>
+        </div>
+        <div class="prod">
+          <h4>&#129504; Psyllium Husk Powder</h4>
+          <p>Finely milled for beverages, functional food, gluten-free bakery.</p>
+          <span class="tag">40 Mesh</span><span class="tag">60 Mesh</span><span class="tag">80 Mesh</span><span class="tag">100 Mesh</span>
+        </div>
+        <div class="prod">
+          <h4>&#127807; Psyllium Seeds (Raw)</h4>
+          <p>Clean whole seeds for processors and pharma manufacturers.</p>
+          <span class="tag">Food Grade</span><span class="tag">Pharma Grade</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PURITY TABLE -->
+    <div>
+      <div class="sec-title">Purity Grades &amp; FOB Pricing</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Grade</th><th>Type</th><th>Swelling</th><th>Price/kg</th></tr></thead>
+          <tbody>
+            <tr><td>70%</td><td><span class="chip c-food">Food</span></td><td>&#8805;35 ml/g</td><td><span class="badge">$2.2–2.4</span></td></tr>
+            <tr><td>85%</td><td><span class="chip c-food">Food</span></td><td>&#8805;40 ml/g</td><td><span class="badge">$3.2–3.7</span></td></tr>
+            <tr><td>95%</td><td><span class="chip c-food">Food</span></td><td>&#8805;50 ml/g</td><td><span class="badge">$4.8–5.2</span></td></tr>
+            <tr><td>98%</td><td><span class="chip c-pharma">Pharma</span></td><td>&#8805;55 ml/g</td><td><span class="badge">$5.8–6.3</span></td></tr>
+            <tr><td>99%</td><td><span class="chip c-org">Premium</span></td><td>&#8805;60 ml/g</td><td><span class="badge">$6.6–7.4</span></td></tr>
+            <tr><td>Organic 99%</td><td><span class="chip c-org">Organic</span></td><td>&#8805;60 ml/g</td><td><span class="badge">$9–12</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPORT MARKET TABLE -->
+  <div>
+    <div class="sec-title">India Export by Country — ITC Trade Map (USD Thousand)</div>
+    <table>
+      <thead><tr><th>Country</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th><th>2025*</th><th>Growth 21&#8594;24</th><th>Share 2024</th></tr></thead>
+      <tbody>
+        <tr><td>&#127482;&#127480; USA</td><td>118,547</td><td>134,383</td><td>134,093</td><td>148,365</td><td>116,328</td><td class="trend-up">+25.1%</td><td>34.0%<div class="bar-wrap"><div class="bar-fill" style="width:100%"></div></div></td></tr>
+        <tr><td>&#127465;&#127466; Germany</td><td>45,140</td><td>54,154</td><td>43,019</td><td>73,502</td><td>61,440</td><td class="trend-up">+62.8%</td><td>16.8%<div class="bar-wrap"><div class="bar-fill" style="width:49%"></div></div></td></tr>
+        <tr><td>&#127470;&#127481; Italy</td><td>15,848</td><td>19,653</td><td>23,888</td><td>35,016</td><td>39,804</td><td class="trend-up">+120.9%</td><td>8.0%<div class="bar-wrap"><div class="bar-fill" style="width:24%"></div></div></td></tr>
+        <tr><td>&#127467;&#127479; France</td><td>4,954</td><td>5,350</td><td>5,212</td><td>12,030</td><td>11,441</td><td class="trend-up">+142.8%</td><td>2.8%<div class="bar-wrap"><div class="bar-fill" style="width:8%"></div></div></td></tr>
+        <tr><td>&#127468;&#127463; UK</td><td>9,194</td><td>11,776</td><td>12,462</td><td>14,282</td><td>11,292</td><td class="trend-up">+55.3%</td><td>3.3%<div class="bar-wrap"><div class="bar-fill" style="width:10%"></div></div></td></tr>
+        <tr><td>&#127463;&#127465; Bangladesh</td><td>9,833</td><td>7,893</td><td>8,306</td><td>10,537</td><td>10,141</td><td class="trend-up">+7.2%</td><td>2.4%<div class="bar-wrap"><div class="bar-fill" style="width:7%"></div></div></td></tr>
+        <tr><td>&#127479;&#127482; Russia</td><td>2,179</td><td>3,650</td><td>4,850</td><td>8,067</td><td>7,644</td><td class="trend-up">+270.2%</td><td>1.8%<div class="bar-wrap"><div class="bar-fill" style="width:5%"></div></div></td></tr>
+        <tr><td>&#127462;&#127466; UAE</td><td>1,446</td><td>1,683</td><td>2,396</td><td>7,646</td><td>7,123</td><td class="trend-up">+428.8%</td><td>1.8%<div class="bar-wrap"><div class="bar-fill" style="width:5%"></div></div></td></tr>
+        <tr><td>&#127462;&#127482; Australia</td><td>6,302</td><td>6,325</td><td>8,342</td><td>8,404</td><td>6,057</td><td class="trend-up">+33.4%</td><td>1.9%<div class="bar-wrap"><div class="bar-fill" style="width:6%"></div></div></td></tr>
+        <tr><td>&#127464;&#127462; Canada</td><td>5,449</td><td>5,527</td><td>5,293</td><td>8,420</td><td>6,564</td><td class="trend-up">+54.5%</td><td>1.9%<div class="bar-wrap"><div class="bar-fill" style="width:6%"></div></div></td></tr>
+        <tr><td>&#127474;&#127462; Morocco</td><td>5</td><td>12</td><td>205</td><td>440</td><td>2,073</td><td class="trend-up">Emerging &#128293;</td><td>&lt;1%<div class="bar-wrap"><div class="bar-fill" style="width:1%"></div></div></td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:0.68rem;color:#888;margin-top:6px;">*2025 partial year data. Source: ITC Trade Map — HS Code 12119032.</p>
+  </div>
+
+  <!-- CERTS + APPLICATIONS -->
+  <div class="two-col">
+    <div>
+      <div class="sec-title">Required Certifications</div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;">
+        <div class="cert"><span class="ci">&#128332;</span><div class="cn">Halal</div><div class="cd">UAE, Gulf, SE Asia</div></div>
+        <div class="cert"><span class="ci">&#10017;&#65039;</span><div class="cn">Kosher</div><div class="cd">USA market</div></div>
+        <div class="cert"><span class="ci">&#127981;</span><div class="cn">HACCP</div><div class="cd">Food grade base</div></div>
+        <div class="cert"><span class="ci">&#128203;</span><div class="cn">ISO 22000</div><div class="cd">EU/US buyers</div></div>
+        <div class="cert"><span class="ci">&#128138;</span><div class="cn">GMP</div><div class="cd">Pharma grade</div></div>
+        <div class="cert"><span class="ci">&#127807;</span><div class="cn">Organic</div><div class="cd">2x price premium</div></div>
+        <div class="cert"><span class="ci">&#127482;&#127480;</span><div class="cn">US FDA</div><div class="cd">USA entry</div></div>
+        <div class="cert"><span class="ci">&#11088;</span><div class="cn">FSSAI</div><div class="cd">India base cert</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="sec-title">Key Applications</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <div class="box" style="padding:10px;"><h3 style="font-size:0.78rem;">&#129536; Digestive Health</h3><p style="font-size:0.72rem;color:#555;margin-top:4px;">Core supplement market. IBS, constipation, regularity.</p></div>
+        <div class="box" style="padding:10px;"><h3 style="font-size:0.78rem;">&#128138; Pharmaceutical</h3><p style="font-size:0.72rem;color:#555;margin-top:4px;">Bulking laxative. FDA-approved cholesterol claim (USA).</p></div>
+        <div class="box" style="padding:10px;"><h3 style="font-size:0.78rem;">&#127838; Gluten-Free Bakery</h3><p style="font-size:0.72rem;color:#555;margin-top:4px;">Natural binder. Rapidly growing segment globally.</p></div>
+        <div class="box" style="padding:10px;"><h3 style="font-size:0.78rem;">&#129380; Beverages &amp; Nutrition</h3><p style="font-size:0.72rem;color:#555;margin-top:4px;">Functional fiber drinks, meal replacement powders.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GLOBAL MARKET + STRATEGY -->
+  <div class="two-col">
+    <div>
+      <div class="sec-title">Global Market Research (CAGR Estimates)</div>
+      <table>
+        <thead><tr><th>Research Firm</th><th>CAGR</th><th>Period</th></tr></thead>
+        <tbody>
+          <tr><td>Future Market Insights</td><td class="trend-up">10.4%</td><td>2026–2036</td></tr>
+          <tr><td>Research &amp; Markets</td><td class="trend-up">7.0%</td><td>2024–2030</td></tr>
+          <tr><td>Strategic Market Research</td><td class="trend-up">6.5%</td><td>2024–2030</td></tr>
+          <tr><td>Persistence Market Research</td><td class="trend-up">6.6%</td><td>2026–2033</td></tr>
+          <tr><td>Straits Research</td><td class="trend-up">4.2%</td><td>2026–2034</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <div class="sec-title">India Production Hub</div>
+      <table>
+        <thead><tr><th>Region</th><th>Role</th></tr></thead>
+        <tbody>
+          <tr><td>Rajasthan</td><td>Largest cultivation base (~70% of India production)</td></tr>
+          <tr><td>Gujarat — Unjha</td><td>Major processing &amp; export hub</td></tr>
+          <tr><td>Gujarat — Siddhpur</td><td>Historic psyllium processing center</td></tr>
+          <tr><td>Mehsana/Patan belt</td><td>Secondary processing cluster</td></tr>
+          <tr><td>Madhya Pradesh</td><td>Smaller cultivation area</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- STRATEGY ROADMAP -->
+  <div>
+    <div class="sec-title">Amar Herbal Origins — Business Growth Roadmap</div>
+    <div class="stages">
+      <div class="stage"><div class="sn">01</div><div class="st">Bulk B2B Husk</div><div class="sd">Standard grades. Build cash flow &amp; buyer base.</div></div>
+      <div class="stage"><div class="sn">02</div><div class="st">High-Purity Grades</div><div class="sd">98–99%. Compete on COA quality, not just price.</div></div>
+      <div class="stage"><div class="sn">03</div><div class="st">Powder + Custom Mesh</div><div class="sd">Milled 60–80 mesh. Serves functional food buyers.</div></div>
+      <div class="stage"><div class="sn">04</div><div class="st">Private Label Retail</div><div class="sd">Buyer's brand on product. Better margins.</div></div>
+      <div class="stage"><div class="sn">05</div><div class="st">Sachets + Branded</div><div class="sd">Own brand sachets. Maximum value-add.</div></div>
+    </div>
+    <div style="background:#f0f9f4;border:1px solid #b8dfc5;border-radius:8px;padding:14px;margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+      <div><div style="font-size:0.7rem;font-weight:700;color:#c9a84c;text-transform:uppercase;margin-bottom:6px;">&#10060; Commodity Strategy (Low Margin)</div><div style="font-size:0.78rem;color:#555;">"99% Psyllium Husk — lowest FOB price" — No differentiation, easily replaced.</div></div>
+      <div><div style="font-size:0.7rem;font-weight:700;color:#2d7a4f;text-transform:uppercase;margin-bottom:6px;">&#10004; Value-Added Strategy (Premium Margin)</div><div style="font-size:0.78rem;color:#555;">"99% Organic + Defined Swelling Index + Controlled Mesh + Microbiology Spec + Private-Label Packaging"</div></div>
+    </div>
+  </div>
+
+</div><!-- end body -->
+
+<footer>
+  Trade data: <span>ITC Trade Map (HS 12119032)</span> &nbsp;|&nbsp; Pricing: <span>Unjha–Siddhpur market, Aug 2026</span> &nbsp;|&nbsp; Market research: FMI, R&amp;M, SMR, Straits Research &nbsp;|&nbsp; &copy; 2026 <span>Amar Herbal Origins</span>
+</footer>
+
+</div>
+</body>
+</html>
